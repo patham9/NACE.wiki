@@ -1,4 +1,6 @@
-For a demo execute
+This demo showcases procedure learning with NACE in combination with declarative reasoning of NARS.
+
+For the demo execute
 ```
 mkdir world9
 cd world9
