@@ -1,5 +1,7 @@
 This demo showcases procedure learning with NACE in combination with declarative reasoning of NARS.
 
+<img width="517" alt="image" src="https://github.com/user-attachments/assets/6ee4dd4f-a1eb-4aea-9cb3-0edbcfa4d2b7">
+
 For the demo execute
 ```
 mkdir world9
